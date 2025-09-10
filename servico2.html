@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Valsa - Clube de Dança XAP</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-lg navbar-dark bg-danger">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">Clube de Dança XAP</a>
+    </div>
+  </nav>
+
+  <div class="container py-5">
+    <h1>Valsa</h1>
+    <p class="lead">Preço: R$ 100,00/mês</p>
+    <p>A dança perfeita para casamentos, festas e ocasiões especiais. A Valsa transmite elegância e harmonia.</p>
+
+    <div class="row g-3 mb-4">
+      <div class="col-md-6"><img src="img/valsa1.jpg" class="img-fluid rounded"></div>
+      <div class="col-md-6"><img src="img/valsa2.png" class="img-fluid rounded"></div>
+    </div>
+
+    <div class="ratio ratio-16x9 mb-4">
+      <iframe src="https://youtu.be/c54kohXtbBQ?feature=shared" title="" ></iframe>
+    </div>
+
+    <ul class="list-group mb-4">
+      <li class="list-group-item">Duração: 1h30 por aula</li>
+      <li class="list-group-item">Dias: Terças e Quintas</li>
+      <li class="list-group-item">Horário: 20h - 21h30</li>
+    </ul>
+
+    <button class="btn btn-danger" data-bs-toggle="modal" data-bs-target="#modalOrcamento">Solicitar Orçamento</button>
+  </div>
+
+  <div class="modal fade" id="modalOrcamento" tabindex="-1">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header bg-danger text-white">
+          <h5 class="modal-title">Solicitar Orçamento - Valsa</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+          <form>
+            <div class="mb-3"><label class="form-label">Nome</label><input type="text" class="form-control"></div>
+            <div class="mb-3"><label class="form-label">E-mail</label><input type="email" class="form-control"></div>
+            <div class="mb-3"><label class="form-label">Telefone</label><input type="text" class="form-control"></div>
+            <div class="mb-3"><label class="form-label">Endereço</label><input type="text" class="form-control"></div>
+            <div class="mb-3"><label class="form-label">Cidade</label><input type="text" class="form-control"></div>
+            <div class="mb-3"><label class="form-label">UF</label><input type="text" class="form-control"></div>
+            <div class="mb-3"><label class="form-label">Data desejada</label><input type="date" class="form-control"></div>
+            <div class="mb-3"><label class="form-label">Observações</label><textarea class="form-control"></textarea></div>
+            <button type="submit" class="btn btn-danger">Enviar</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
